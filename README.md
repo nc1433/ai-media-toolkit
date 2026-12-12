@@ -1,11 +1,11 @@
-# AI Creations Toolkit
+# AI Media Toolkit
 
 Utility scripts for downloading YouTube reference videos, trimming frame-accurate clips (H.264 + AAC `.mp4`, ready for tools like Kling Motion Control), and picking crisp full-resolution frames from video files.
 
-All commands below assume you are running from the `scripts/` folder:
+All commands below assume you are running from the `ai-media-toolkit/` folder:
 
 ```powershell
-cd scripts
+cd ai-media-toolkit
 ```
 
 ---
