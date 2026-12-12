@@ -1,0 +1,42 @@
+---------------------------Frame picker-----------------------------------------
+Usage
+Run it from your terminal on any .mp4, .mov, or .mkv file:
+
+python frame_picker.py noor-pop-video-20.mp4
+
+
+Why this works well for picking portraits
+Clean full-res exports: The on-screen frame counter and timestamp HUD are drawn onto a preview copy, so your saved PNGs are untouched at the video's native resolution.
+
+Motion-blur avoidance: Scrub close to a scene with the slider, then tap A / D (or , / .) to step single frames until you land on the exact frame where eyes are open and motion blur is minimal before hitting S or Space.
+
+Automatic organization: Saves files into a <video_name>_frames/ folder named with both frame index and timestamp (e.g., noor-pop-video-20_f00079_3.29s.png).
+
+
+
+
+---------------------------------youtube downloader -------------------------------------
+
+pip install -U "yt-dlp[default]"  (only first time, it is alredy done on this pc)
+
+Usage Examples
+Download the full video with merged audio:
+
+python yt_ref_downloader.py "https://www.youtube.com/watch?v=VIDEO_ID" --start 00:01:12 --duration 8
+
+Download and extract an exact 8-second dance clip starting at 01:12 (ready for Kling Motion Control):
+How You Can Cut More Clips Now (Zero Re-Download)
+Using the same YouTube URL (finds [3oMZeuGz7og].mp4 in youtube_refs/ and trims immediately):
+
+python yt_ref_downloader.py "https://www.youtube.com/watch?v=3oMZeuGz7og&list=RD3oMZeuGz7og" --start 00:02:30 --duration 2
+
+
+Why It's Built This Way
+Kling-ready codecs (avc1 + aac): YouTube defaults to VP9/AV1 video and Opus audio, which some web video editors and AI motion-transfer tools reject. This format selector prioritizes H.264 + AAC inside an .mp4 container so the file uploads cleanly without re-encoding errors.
+
+Fast local trimming: Downloading the full clip and trimming locally with FFmpeg avoids YouTube's known ~32 KiB/s server-side throttling on mid-video range requests (--download-sections), while giving you frame-accurate start/end points for clean dance loops.
+
+
+
+
+python yt_ref_downloader.py  "https://www.youtube.com/shorts/kwCcR7tgZb8"

@@ -1,0 +1,64 @@
+# Cookies & secrets
+youtube_cookies.txt
+*cookies*.txt
+.env
+.env.*
+
+# Media & generated content folders
+kling generated/
+pics/
+song covers/
+sound/
+youtube_refs/
+*_frames/
+
+# Video files
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.flv
+*.wmv
+*.m4v
+*.ts
+*.part
+
+# Audio & DAW project files
+*.wav
+*.mp3
+*.flac
+*.aac
+*.m4a
+*.ogg
+*.opus
+*.wma
+*.aiff
+*.aup3
+*.aup3-shm
+*.aup3-wal
+*.aup4
+*.aup4-shm
+*.aup4-wal
+
+# Image files
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.heic
+*.avif
+*.psd
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+desktop.ini
